@@ -1,0 +1,17 @@
+{
+  "app_id": "Bug_Recorder_1C",
+  "artifact": {
+    "asset_id": 889395299,
+    "launcher": {
+      "Bug_Recorder_1C.bat": "b4b8dfad3859f8dcf051a7f17d1d10e2a452e6588281b068297729ba65ca4d8e",
+      "manage.py": "90bf0868132bc225fa9f5f138022ec8b3d2e4f34b9dcf202a54a3ccca7bd73a0"
+    },
+    "payload": "Bug_Recorder_1C/versions/0.1.68",
+    "sha256": "6990b06dd3a8a909864bb61bd1f344de652c68b0a44924d0cf2e8f3a47d04f24",
+    "size": 644820
+  },
+  "artifact_ready": true,
+  "ready": false,
+  "version": "0.1.68",
+  "signature": "jElMVp2JvBpoJIoQQzDvBi81ENudZa8/L25TOWjTBqGSMe/3cJGs2/tVHbfZRyEx8gqjDqa3lG8tGf4+U4VEyn8lFSmpsIDG9yyMEbh48MY2BzOhXzTCQvDpWXcb4pC8G4zuZNR2NgBNR1HoNf1a+3eJ1//ch6ISXUHOcJiKI8E3jRJ9NL1fsPs5x/N0TX2AzXO2kiDddW2id4JdsZK2Luh2zU6MGzGK9OWXtCBVzaRf/9hE/HHj7dkOrm9P+5L8kW9sjjQzp5IZ+wDtDG3H2xdhSqdbe8MNzMHztL9vPfxnjDQ6j86ji4HiMIIjFaDa1ZE/oRBQyHwX94AryEwr+6T7y2j8OG5BjkiJVAKpiUId5jtCutr2eKi3YTaDCgy9J2SYfxUwQ5LdIdRzvWsTtfNPh+gz3mFYAIqncJa/tJxdGEflijKivqG8t2owwgBhkEgQ+d/FMG5GIx3NTs9Qlto/wz+EjSBlVQivvxikzWJPIb7LzK1SnYKRNwjDAoVc"
+}
